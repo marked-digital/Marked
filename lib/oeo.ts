@@ -456,21 +456,14 @@ export const OEO: CaseStudy = {
       { name: "Reviews", type: "SOCIAL PROOF", thumb: "list", image: "/work/ontario-education-online/reviews.jpg", href: "https://ontarioeducationonline.ca/pages/reviews" },
       { name: "Inside the virtual classroom", type: "COURSE TOUR", thumb: "dark", image: "/work/ontario-education-online/virtual-classroom.jpg", href: "https://ontarioeducationonline.ca/pages/virtual-classroom" },
     ],
-    // Before: the Grade 9 Core French page (FSF1D), still on the legacy
-    // course template. After: the Grade 12 Chemistry page (SCH4U) on the
-    // rebuilt enrol-first template (the "Enhanced product pages" card). Both
-    // are captured live on 30 Nov 2026 at a 1280px viewport, 2x, from just
-    // below the shared header (1280×1100 CSS px: the whole course hero, plus
-    // the trust bar and university logos on the rebuilt page), saved at 1600
-    // wide. The slider takes the captures' shape, so recapture both at the
-    // same size or change the aspect-ratio on .oeo-compare--shots to match.
+    // PLACEHOLDER: swap for real captures of the legacy and rebuilt page.
     compare: {
       label: "BEFORE / AFTER · COURSE PAGE REBUILD",
       caption: "DRAG TO COMPARE: LEGACY COURSE PAGE VS. REBUILT ENROL-FIRST TEMPLATE",
-      beforeImage: "/work/ontario-education-online/course-before.jpg",
-      afterImage: "/work/ontario-education-online/course-after.jpg",
-      beforeAlt: "The legacy course page: Grade 9 Academic Core French, with a large course cover image, title, price and prerequisite",
-      afterAlt: "The rebuilt enrol-first course page: Grade 12 University Chemistry, with course facts and rating beside a price card and Enrol Now button",
+      beforeImage: undefined,
+      afterImage: undefined,
+      beforeAlt: "The legacy course page, before the rebuild",
+      afterAlt: "The rebuilt enrol-first course page",
     },
   },
 

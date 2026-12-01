@@ -992,7 +992,7 @@ function Compare({ c }: { c: NonNullable<CaseStudyData["shipped"]["compare"]> })
   return (
     <div data-rev style={{ marginTop: 70 }}>
       <Label>{c.label}</Label>
-      <div className={c.beforeImage && c.afterImage ? "oeo-compare oeo-compare--shots" : "oeo-compare"} ref={ref}>
+      <div className="oeo-compare" ref={ref}>
         {/* BEFORE: the cluttered legacy page */}
         <div className="oeo-compare-layer oeo-compare-before">
           {c.beforeImage ? (
