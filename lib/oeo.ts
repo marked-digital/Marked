@@ -17,8 +17,8 @@
 //
 // PLACEHOLDER. Everything else numeric on the page lives in this file and is
 // marked below: the revenue series, the market/channel splits, the platform
-// list, the page-build count and names, and the hero meta. Swap the values
-// here and the page needs no other edit.
+// list and the hero meta. The shipped pages are real (see `shipped` below).
+// Swap the values here and the page needs no other edit.
 //
 // No client quote: the page closes with the Google reviews section from the
 // homepage, fed in by app/work/ontario-education-online/page.tsx.
@@ -433,19 +433,28 @@ export const OEO: CaseStudy = {
 
   shipped: {
     kicker: "/ 06 · Shipped",
-    // PLACEHOLDER: build count and card names.
-    heading: "26 page builds in nine months.",
-    body: "Every course launch, market and campaign got its own page, designed, shipped and instrumented by the same team.",
+    // Nine real builds, each card linking to the live page. Keep the heading
+    // count equal to `pages.length`.
+    //
+    // Screenshots: each card shows a 500×380 capture of a 1280×973 window of
+    // the live page, taken 30 Nov 2026, in public/work/ontario-education-online/.
+    // The window is the page's strongest section, not always its first screen:
+    // the full-time card shows the grade pricing grid and the virtual classroom
+    // card shows the Gemini Notebook step. When the site changes, recapture the
+    // set whole rather than mixing old and new captures.
+    heading: "Nine page builds in nine months.",
+    body: "A new homepage, the category and course templates behind every course, and the pages that answer families' biggest questions, each designed, shipped and instrumented by the same team.",
     scrollHint: "Scroll →",
-    more: { count: 19, label: "More pages" },
     pages: [
-      { name: "Homepage 2.0", type: "CORE SITE", thumb: "hero" },
-      { name: "Enrol-first course page", type: "TEMPLATE", thumb: "split" },
-      { name: "Program finder", type: "TOOL", thumb: "form" },
-      { name: "Course catalogue", type: "TEMPLATE", thumb: "grid" },
-      { name: "Summer school LP", type: "CAMPAIGN", thumb: "dark" },
-      { name: "International students hub", type: "MARKET", thumb: "profile" },
-      { name: "Student stories hub", type: "CONTENT", thumb: "list" },
+      { name: "Homepage", type: "CORE SITE", thumb: "hero", image: "/work/ontario-education-online/home.jpg", href: "https://ontarioeducationonline.ca/" },
+      { name: "Category pages", type: "COLLECTION TEMPLATE", thumb: "grid", image: "/work/ontario-education-online/grade-12.jpg", href: "https://ontarioeducationonline.ca/collections/grade-12" },
+      { name: "Enhanced product pages", type: "COURSE TEMPLATE", thumb: "split", image: "/work/ontario-education-online/chemistry-grade-12.jpg", href: "https://ontarioeducationonline.ca/products/chemistry-grade-12-university" },
+      { name: "Full-time enrolment", type: "PROGRAM", thumb: "profile", image: "/work/ontario-education-online/full-time-enrolment.jpg", href: "https://ontarioeducationonline.ca/pages/full-time-enrolment" },
+      { name: "International students", type: "MARKET", thumb: "hero", image: "/work/ontario-education-online/international-students.jpg", href: "https://ontarioeducationonline.ca/pages/international-students" },
+      { name: "PLAR assessment", type: "SERVICE", thumb: "form", image: "/work/ontario-education-online/plar-assessment.jpg", href: "https://ontarioeducationonline.ca/pages/plar-assessment" },
+      { name: "FAQ", type: "ANSWERS BY TOPIC", thumb: "list", image: "/work/ontario-education-online/faq.jpg", href: "https://ontarioeducationonline.ca/pages/frequently-asked-questions" },
+      { name: "Reviews", type: "SOCIAL PROOF", thumb: "list", image: "/work/ontario-education-online/reviews.jpg", href: "https://ontarioeducationonline.ca/pages/reviews" },
+      { name: "Inside the virtual classroom", type: "COURSE TOUR", thumb: "dark", image: "/work/ontario-education-online/virtual-classroom.jpg", href: "https://ontarioeducationonline.ca/pages/virtual-classroom" },
     ],
     // PLACEHOLDER: swap for real captures of the legacy and rebuilt page.
     compare: {
