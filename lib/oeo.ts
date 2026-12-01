@@ -433,7 +433,7 @@ export const OEO: CaseStudy = {
 
   shipped: {
     kicker: "/ 06 · Shipped",
-    // Seven real builds, each card linking to the live page. Keep the heading
+    // Nine real builds, each card linking to the live page. Keep the heading
     // count equal to `pages.length`.
     //
     // Screenshots: each card shows a 500×380 capture of a 1280×973 window of
@@ -442,7 +442,7 @@ export const OEO: CaseStudy = {
     // the full-time card shows the grade pricing grid and the virtual classroom
     // card shows the Gemini Notebook step. When the site changes, recapture the
     // set whole rather than mixing old and new captures.
-    heading: "Seven page builds in nine months.",
+    heading: "Nine page builds in nine months.",
     body: "A new homepage, the category and course templates behind every course, and the pages that answer families' biggest questions, each designed, shipped and instrumented by the same team.",
     scrollHint: "Scroll →",
     pages: [
@@ -450,18 +450,24 @@ export const OEO: CaseStudy = {
       { name: "Category pages", type: "COLLECTION TEMPLATE", thumb: "grid", image: "/work/ontario-education-online/grade-12.jpg", href: "https://ontarioeducationonline.ca/collections/grade-12" },
       { name: "Enhanced product pages", type: "COURSE TEMPLATE", thumb: "split", image: "/work/ontario-education-online/chemistry-grade-12.jpg", href: "https://ontarioeducationonline.ca/products/chemistry-grade-12-university" },
       { name: "Full-time enrolment", type: "PROGRAM", thumb: "profile", image: "/work/ontario-education-online/full-time-enrolment.jpg", href: "https://ontarioeducationonline.ca/pages/full-time-enrolment" },
+      { name: "International students", type: "MARKET", thumb: "hero", image: "/work/ontario-education-online/international-students.jpg", href: "https://ontarioeducationonline.ca/pages/international-students" },
       { name: "PLAR assessment", type: "SERVICE", thumb: "form", image: "/work/ontario-education-online/plar-assessment.jpg", href: "https://ontarioeducationonline.ca/pages/plar-assessment" },
       { name: "FAQ", type: "ANSWERS BY TOPIC", thumb: "list", image: "/work/ontario-education-online/faq.jpg", href: "https://ontarioeducationonline.ca/pages/frequently-asked-questions" },
+      { name: "Reviews", type: "SOCIAL PROOF", thumb: "list", image: "/work/ontario-education-online/reviews.jpg", href: "https://ontarioeducationonline.ca/pages/reviews" },
       { name: "Inside the virtual classroom", type: "COURSE TOUR", thumb: "dark", image: "/work/ontario-education-online/virtual-classroom.jpg", href: "https://ontarioeducationonline.ca/pages/virtual-classroom" },
     ],
-    // PLACEHOLDER: swap for real captures of the legacy and rebuilt page.
+    // Before: the Grade 9 Core French page (FSF1D), still on the legacy
+    // course template. After: the Grade 12 Chemistry page (SCH4U) on the
+    // rebuilt enrol-first template (the "Enhanced product pages" card). Both
+    // are captured live on 30 Nov 2026 at a 1280px viewport, 2x, from just
+    // below the shared header (1280×540 CSS px), saved at 1600 wide.
     compare: {
       label: "BEFORE / AFTER · COURSE PAGE REBUILD",
       caption: "DRAG TO COMPARE: LEGACY COURSE PAGE VS. REBUILT ENROL-FIRST TEMPLATE",
-      beforeImage: undefined,
-      afterImage: undefined,
-      beforeAlt: "The legacy course page, before the rebuild",
-      afterAlt: "The rebuilt enrol-first course page",
+      beforeImage: "/work/ontario-education-online/course-before.jpg",
+      afterImage: "/work/ontario-education-online/course-after.jpg",
+      beforeAlt: "The legacy course page: Grade 9 Academic Core French, with a large course cover image, title, price and prerequisite",
+      afterAlt: "The rebuilt enrol-first course page: Grade 12 University Chemistry, with course facts and rating beside a price card and Enrol Now button",
     },
   },
 
