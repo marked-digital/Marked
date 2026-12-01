@@ -460,7 +460,10 @@ export const OEO: CaseStudy = {
     // course template. After: the Grade 12 Chemistry page (SCH4U) on the
     // rebuilt enrol-first template (the "Enhanced product pages" card). Both
     // are captured live on 30 Nov 2026 at a 1280px viewport, 2x, from just
-    // below the shared header (1280×540 CSS px), saved at 1600 wide.
+    // below the shared header (1280×1100 CSS px: the whole course hero, plus
+    // the trust bar and university logos on the rebuilt page), saved at 1600
+    // wide. The slider takes the captures' shape, so recapture both at the
+    // same size or change the aspect-ratio on .oeo-compare--shots to match.
     compare: {
       label: "BEFORE / AFTER · COURSE PAGE REBUILD",
       caption: "DRAG TO COMPARE: LEGACY COURSE PAGE VS. REBUILT ENROL-FIRST TEMPLATE",

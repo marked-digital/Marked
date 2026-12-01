@@ -2643,6 +2643,12 @@
   height: clamp(280px, 36vw, 440px);
   overflow: hidden;
 }
+/* With real captures the box takes their shape (1280×1100 CSS px of page),
+   so the whole capture shows at every width instead of a short strip. */
+.oeo-compare--shots {
+  height: auto;
+  aspect-ratio: 1280 / 1100;
+}
 .oeo-compare-layer {
   position: absolute;
   inset: 0;
